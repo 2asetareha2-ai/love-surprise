@@ -4,11 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Love ❤️</title>
+<title>روزت مبارک پسر کوچولوم ❤️</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap');
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -31,7 +34,10 @@ body {
 }
 
 @keyframes float {
-  to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
 }
 
 main {
@@ -56,8 +62,15 @@ main {
   50% { transform: scale(1.17); }
 }
 
-h1 { font-size: 35px; margin: 15px 0; }
-p { line-height: 2.2; color: #f5cadd; }
+h1 {
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+p {
+  line-height: 2.2;
+  color: #f5cadd;
+}
 
 .card {
   margin-top: 30px;
@@ -83,9 +96,13 @@ button {
   cursor: pointer;
 }
 
-button:active { transform: scale(.96); }
+button:active {
+  transform: scale(.96);
+}
 
-.hidden { display: none; }
+.hidden {
+  display: none;
+}
 
 .small {
   font-size: 12px;
@@ -111,106 +128,138 @@ footer {
 }
 </style>
 </head>
+
 <body>
 
 <div id="hearts"></div>
 
 <main>
-  <div class="small glow">A SPECIAL GIFT FOR YOU</div>
 
-  <div class="heart-icon">❤️</div>
+<div class="small glow">A SPECIAL GIFT FOR YOU</div>
 
-  <h1 class="glow">روزت مبارک پسر کوچولوم</h1>
+<div class="heart-icon">❤️</div>
 
-  <p>
-    یه سورپرایز کوچولو دارم برات...
-    <br>
-    آماده‌ای وارد دنیای کوچولوی من بشی؟
-  </p>
+<h1 class="glow">روزت مبارک پسر کوچولوم</h1>
 
-  <button onclick="openGift()">
-    باز کردن سورپرایز ♡
-  </button>
+<p>
+یه سورپرایز مخصوص خودت دارم...
+<br>
+آماده‌ای وارد دنیای کوچولوی من بشی؟
+</p>
 
-  <section id="gift" class="hidden">
+<button onclick="openGift()">
+باز کردن سورپرایز ♡
+</button>
 
-    <div class="card">
-      <div class="glow">01 — YOU & ME</div>
-      <h2>تو خاص‌ترین اتفاق منی 🖤</h2>
-      <p>
-        بین این همه آدم تو همون کسی هستی
-        که بودنش دنیای منو قشنگ‌تر کرده.
-      </p>
-    </div>
+<section id="gift" class="hidden">
 
-    <div class="card">
-      <div class="glow">02 — MY FAVORITE PERSON</div>
-      <h2>چند دلیل برای دوست داشتنت</h2>
-      <p>
-        لبخندت<br>
-        مهربونیت<br>
-        صدات<br>
-        بودنت<br>
-        و تمام چیزهای کوچیکی که تو رو، تو می‌کنه.
-      </p>
-    </div>
+<div class="card">
+<div class="glow">01 — YOU & ME</div>
+<h2>تو خاص‌ترین اتفاق منی 🖤</h2>
+<p>
+بین این همه آدم تو همون کسی هستی
+که بودنش دنیای منو قشنگ‌تر کرده.
+</p>
+</div>
 
-    <div class="card">
-      <div class="glow">03 — SECRET LETTER</div>
-      <h2>یه نامه فقط برای تو 💌</h2>
+<div class="card">
+<div class="glow">02 — MY FAVORITE PERSON</div>
+<h2>چند دلیل برای دوست داشتنت</h2>
+<p>
+لبخندت<br>
+مهربونیت<br>
+صدات<br>
+بودنت<br>
+و تمام چیزهای کوچیکی که تو رو، تو می‌کنه.
+</p>
+</div>
 
-      <button onclick="showLetter()">
-        باز کردن نامه
-      </button>
+<div class="card">
+<div class="glow">03 — SECRET LETTER</div>
+<h2>یه نامه فقط برای تو 💌</h2>
 
-      <div id="letter" class="hidden">
-        عزیزترین آدم من...
+<button onclick="showLetter()">
+باز کردن نامه
+</button>
 
-        شاید فاصله بینمون باشه،
-        شاید نتونم امروز کنارت باشم،
-        ولی می‌خوام بدونی که بودنت
-        یکی از قشنگ‌ترین اتفاق‌های زندگی منه.
+<div id="letter" class="hidden">
+عزیزترین پسر کوچولوی من...
 
-        ممنونم که هستی،
-        ممنونم که خودتی.
+شاید فاصله بینمون باشه،
+شاید نتونم امروز کنارت باشم،
+ولی می‌خوام بدونی که بودنت
+یکی از قشنگ‌ترین اتفاق‌های زندگی منه.
 
-        روزت مبارک عشق من.
-        دوستت دارم، بیشتر از چیزی که
-        بشه با کلمه‌ها گفت. ❤️
-      </div>
-    </div>
+ممنونم که هستی،
+ممنونم که خودتی.
 
-    <div class="card">
-      <div class="glow">04 — FOREVER?</div>
-      <h2>یه سؤال مهم دارم...</h2>
-      <p>اگه دوباره فرصت انتخاب داشته باشی، منو انتخاب می‌کنی؟ 🥹</p>
+روزت مبارک پسر کوچولوم.
+دوستت دارم، بیشتر از چیزی که
+بشه با کلمه‌ها گفت. ❤️
+</div>
+</div>
 
-      <button onclick="answer()">
-        معلومه که آره ❤️
-      </button>
+<div class="card">
+<div class="glow">04 — FOREVER?</div>
 
-      <div id="answer" class="hidden glow">
-        پس قرارمون اینه:
-        <br>
-        باز هم من و تو... 💗
-      </div>
-    </div>
+<div style="font-size:45px">🥺💗</div>
 
-    <div class="line"></div>
+<h2>یه سؤال خیلی مهم دارم...</h2>
 
-    <h2 class="glow">You are my favorite person.</h2>
-    <p>با عشق، از طرف کسی که خیلی دوستت داره ❤️</p>
+<p>میشه تا همیشه کنارم بمونی؟</p>
 
-  </section>
+<button onclick="sayYes()">
+معلومه که آره 😍❤️
+</button>
+
+<button onclick="sayNo()" style="background:#333">
+نه 😈
+</button>
+
+<div id="yesMessage" class="hidden">
+<h2 class="glow">می‌دونستممم! 🥹💗</h2>
+<p>
+آخه مگه میشه منو انتخاب نکنی؟ 😂❤️
+<br>
+قراره کلی خاطره قشنگ با هم بسازیم!
+<br>
+یه عالمه بوس طلبت پسر کوچولوم 😘
+</p>
+</div>
+
+<div id="noMessage" class="hidden">
+<h2 class="glow">اوه اوه! نه؟! 😈</h2>
+<p>
+فکر کردی انقدر راحت می‌تونی فرار کنی؟ 😂
+<br>
+تو مجبوری تا آخر عمرت با من باشی
+پسر کوچولوم! 🤣❤️
+<br>
+حالا بیا یه بوس بده 😘
+</p>
+</div>
+
+</div>
+
+<div class="line"></div>
+
+<h2 class="glow">You are my favorite person.</h2>
+
+<p>با عشق، از طرف کسی که خیلی دوستت داره ❤️</p>
+
+</section>
+
 </main>
 
 <footer>
-  Made with love, just for you ♡
+Made with love, just for you ♡
 </footer>
 
 <script>
+
 function openGift() {
   document.getElementById('gift').style.display = 'block';
+
   document.getElementById('gift').scrollIntoView({
     behavior: 'smooth'
   });
@@ -220,19 +269,40 @@ function showLetter() {
   document.getElementById('letter').style.display = 'block';
 }
 
-function answer() {
-  document.getElementById('answer').style.display = 'block';
+function sayYes() {
+  document.getElementById('yesMessage').style.display = 'block';
+  document.getElementById('noMessage').style.display = 'none';
+  makeHearts();
 }
 
-for(let i=0; i<18; i++) {
+function sayNo() {
+  document.getElementById('noMessage').style.display = 'block';
+  document.getElementById('yesMessage').style.display = 'none';
+  makeHearts();
+}
+
+function makeHearts() {
+  for (let i = 0; i < 12; i++) {
+    let h = document.createElement('div');
+    h.innerHTML = '♥';
+    h.className = 'heart';
+    h.style.left = Math.random() * 100 + 'vw';
+    h.style.animationDelay = Math.random() * 2 + 's';
+    h.style.fontSize = (15 + Math.random() * 25) + 'px';
+    document.body.appendChild(h);
+  }
+}
+
+for (let i = 0; i < 18; i++) {
   let h = document.createElement('div');
   h.className = 'heart';
   h.innerHTML = '♥';
-  h.style.left = Math.random()*100 + 'vw';
-  h.style.animationDelay = Math.random()*8 + 's';
-  h.style.fontSize = (12+Math.random()*22)+'px';
+  h.style.left = Math.random() * 100 + 'vw';
+  h.style.animationDelay = Math.random() * 8 + 's';
+  h.style.fontSize = (12 + Math.random() * 22) + 'px';
   document.getElementById('hearts').appendChild(h);
 }
+
 </script>
 
 </body>
