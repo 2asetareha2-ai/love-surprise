@@ -131,6 +131,10 @@ footer {
 
 <body>
 
+<audio id="bgMusic" loop preload="auto">
+  <source src="Oh%20Na%20Na%20Na%20%5BBiaMusic.ir%5D.mp3" type="audio/mpeg">
+</audio>
+
 <div id="hearts"></div>
 
 <main>
@@ -256,6 +260,21 @@ Made with love, just for you ♡
 </footer>
 
 <script>
+
+const music = document.getElementById('bgMusic');
+
+function playMusic() {
+  music.play().catch(() => {});
+}
+
+// تلاش برای پخش خودکار هنگام ورود
+window.addEventListener('load', () => {
+  playMusic();
+});
+
+// اگر مرورگر پخش خودکار را مسدود کرد، با اولین تعامل شروع شود
+document.addEventListener('click', playMusic, { once: true });
+document.addEventListener('touchstart', playMusic, { once: true });
 
 function openGift() {
   document.getElementById('gift').style.display = 'block';
